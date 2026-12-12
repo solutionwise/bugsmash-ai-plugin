@@ -1,7 +1,7 @@
-name: Publish BugSmash MCP 1.0.0
+name: Publish BugSmash MCP 1.0.1
 on:
   push:
-    branches: [listings/mcp-1.0.0]
+    branches: [listings/mcp-1.0.1]
     paths: [server.json, .github/workflows/publish-mcp.yml]
 permissions:
   contents: read

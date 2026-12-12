@@ -3,7 +3,14 @@
   "name": "io.github.solutionwise/bugsmash",
   "title": "BugSmash",
   "description": "Manage review projects, versions and visual feedback on websites, designs, videos and PDFs.",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/solutionwise/bugsmash-ai-plugin/9f398642d333d47cd84a0438d746505ce0cb1b58/plugins/bugsmash/assets/bugsmash-icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
   "websiteUrl": "https://bugsmash.io/",
   "repository": {"url": "https://github.com/solutionwise/bugsmash-ai-plugin", "source": "github"},
   "remotes": [{"type": "streamable-http", "url": "https://api.bugsmash.io/mcp"}]
