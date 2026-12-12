@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.solutionwise/bugsmash",
+  "title": "BugSmash",
+  "description": "Manage review projects, versions and visual feedback on websites, designs, videos and PDFs.",
+  "version": "1.0.0",
+  "websiteUrl": "https://bugsmash.io/",
+  "repository": {"url": "https://github.com/solutionwise/bugsmash-ai-plugin", "source": "github"},
+  "remotes": [{"type": "streamable-http", "url": "https://api.bugsmash.io/mcp"}]
+}
